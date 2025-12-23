@@ -121,7 +121,7 @@ sudo sh -c 'echo none > /sys/kernel/debug/sched_ext/scheduler'
 
 ---
 
-## 10. Referências (mantidas)  
+## 10. Referências 
 
 1. Tom's Hardware, “Facebook deploys the Steam Deck’s Linux scheduler across its data centers” (2025‑12‑22).  
 2. Linux Plumbers Conference, “How do we make a Steamdeck scheduler work on large servers” (2025‑12‑18).  
