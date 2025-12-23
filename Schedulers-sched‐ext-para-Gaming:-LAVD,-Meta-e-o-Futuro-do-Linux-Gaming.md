@@ -139,7 +139,3 @@ sudo sh -c 'echo none > /sys/kernel/debug/sched_ext/scheduler'
 14. bpfconf, “Sched Ext Framework Features” (2024).  
 15. Reddit r/linux_gaming, “Sched_ext scheduler is a game changer” (2025‑07‑15).  
 16. YouTube, “The most underrated Linux Kernel feature: SCHED_EXT” (2025‑04‑13).  
-
----  
-
-**Nota final:** O artigo agora segue o estilo de um wiki: cabeçalhos claros, listas, tabelas e referências bem formatadas. Ele mantém a informação técnica original, mas elimina emojis e ícones, tornando o texto mais profissional e legível.
