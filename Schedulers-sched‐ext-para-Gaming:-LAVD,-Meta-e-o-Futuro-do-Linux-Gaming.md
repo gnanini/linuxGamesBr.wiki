@@ -1,21 +1,3 @@
-**Nota do seu prompt: 8,5/10**
-
-> **Pontos fortes**  
-> - Objetivo claro: transformar o texto em um artigo de wiki fluído.  
-> - Estrutura bem definida (sumário, seções numeradas, subtítulos).  
-> - Referências numeradas, o que facilita a verificação de fontes.  
-> - Menciona tecnologias específicas (sched‑ext, LAVD, etc.) e exemplos de ganhos.  
-
-> **O que pode melhorar**  
-> - O texto original já contém ícones e emojis que você pediu para remover, mas alguns ainda ficaram (por exemplo, “🏆”, “⚠️”, “✅”).  
-> - Há repetições desnecessárias (ex.: “LAVD” mencionado em cada subseção).  
-> - Algumas seções têm títulos excessivamente longos ou redundantes.  
-> - O uso de listas de código em blocos pode ser simplificado para evitar confusão.  
-
----
-
-## 1. Versão revisada – Artigo de Wiki fluído
-
 > **Schedulers sched‑ext para Gaming: LAVD, Meta e o Futuro do Linux Gaming**  
 > *Como o scheduler de gaming do Steam Deck se tornou ferramenta estratégica do Meta e o que isso significa para gamers Linux*  
 
